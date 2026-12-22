@@ -1,18 +1,20 @@
 ---
 name: remember-it
-description: Recover relevant project context from local Markdown or Obsidian notes when starting or resuming work, including requests that omit "check my brains". Skip unrelated and self-contained questions. Save a handoff only when the user explicitly asks to store it in project memory.
+description: Retrieve previous project decisions or handoffs for ongoing work that depends on them, or handle a direct project memory lookup or save request. Skip standalone builds, reference recreations, benchmarks and tasks already covered by the current chat.
 ---
 
 # Remember It
 
-## Decide before opening notes
+## Check relevance before reading the map
 
-At the first project task in a chat, and when the target changes, decide whether prior context could affect the work. Do this even if the chat started with casual conversation.
+Respect a request to ignore memory. A direct request to consult or update project notes qualifies. For implicit recall, require both of these signals from the request and available conversation before opening the map or vault.
 
-- Recall for work on a known project, a request to continue, a question about past decisions, or an explicit notes lookup. A bug report about "this repo" can qualify without a project name.
-- Skip greetings, general advice, standalone examples, and tasks fully answered by the supplied material. Being inside a project directory or mentioning the same technology is insufficient. Respect requests to start fresh or ignore memory.
-- Prefer the project named in the current request over the open folder. Use the conversation and workspace identity to resolve "here" or "continue". If several projects still fit and the difference matters, ask one focused question before opening their notes. Do not blend their histories.
-- Reuse context already read for this task. Recheck only if scope, freshness, or the user's request warrants it. Drop irrelevant context on a topic switch.
+1. **Continuity.** The user is resuming earlier work or targeting an existing project, such as "fix checkout in this repo". A folder, a familiar tool or a previous unrelated task alone does not establish continuity.
+2. **Missing history.** Identify a specific earlier decision, constraint or pending step that could affect the answer and is missing from this chat. If the supplied material and ordinary workspace inspection suffice, skip recall.
+
+For example, building a timed standalone scene from a screenshot needs no memory, even after working on another scene. Integrating that scene into an existing game using last week's agreed performance budget qualifies. "Make the leaves darker" immediately after creating the scene uses the current chat.
+
+If neither the project nor its history matters, proceed without asking about memory. If a genuine continuation could refer to several projects, clarify only when the choice affects the work. Prefer the user's current target over the open folder. Reassess when the topic changes and reuse already retrieved facts while fresh. Never carry unrelated project assumptions into a new task.
 
 ## Recall with a small read
 
