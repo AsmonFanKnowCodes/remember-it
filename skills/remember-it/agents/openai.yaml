@@ -1,0 +1,3 @@
+interface:
+  display_name: "Remember It"
+  short_description: "Recall project notes automatically and save on request"
